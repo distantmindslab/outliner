@@ -103,6 +103,8 @@ Press `Ctrl/⌘+/` in the app for the full shortcut reference.
 
 ## Run it
 
+Download and unzip, then from inside the folder run:
+
 ```bash
 npm install
 npm run dev      # open the printed http://localhost:5273
